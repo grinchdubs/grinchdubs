@@ -18,7 +18,9 @@ Audiovisual Integration: Generative visuals driven by audio input for live perfo
 Connect
 
 Website / Portfolio — https://grnch.xyz
+
 Instagram — https://instagram.com/grnchdubs
+
 Bandcamp — https://grnch.bandcamp.com
 
 
