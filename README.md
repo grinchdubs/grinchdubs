@@ -1,10 +1,11 @@
-GRNCH
-TouchDesigner Artist/Dev
+**GRNCH**
+
+**TouchDesigner Artist/Dev**
 
 I build TouchDesigner tools and open-source components for generative workflows, live performance, and studio production.
 My repos focus on extending what you can do inside TD: live-coding Hydra, post-processing, parameter management, sensor input, and hardware output.
 
-What I build
+**What I build**
 
 TouchDesigner Tools: Creator of Hydra2TD, PoST, and TD Copier Tools. Open-source components for live-coding, post-processing, and workspace management on GitHub.
 
@@ -15,7 +16,7 @@ Teaching: TouchDesigner workshops at NYC Resistor and Secret Riso Club. Shares w
 Audiovisual Integration: Generative visuals driven by audio input for live performance and installation. Multi-channel work mapped at Arcadia Earth and National Sawdust.
 
 
-Connect
+**Connect**
 
 Website / Portfolio — https://grnch.xyz
 
