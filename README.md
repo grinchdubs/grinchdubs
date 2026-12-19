@@ -24,4 +24,6 @@ Instagram — https://instagram.com/grnchdubs
 
 Bandcamp — https://grnch.bandcamp.com
 
+Substack — https://grnch.substack.com/
+
 
